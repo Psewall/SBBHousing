@@ -4,7 +4,7 @@ Static site for SBB Housing: building and remodeling Idaho homes for resale.
 
 ## Structure
 - `index.html` — landing page (hero, about, project cards, contact)
-- `projects/604-woodlands.html` — McCall new construction ($1.3M, completion April 2027)
+- `projects/604-woodlands.html` — McCall new construction ($1,395,000, completion January 2027; specs preliminary, Rev. Dec 16, 2026)
 - `style.css` — all styles
 
 ## Deploy
